@@ -1,0 +1,3 @@
+# Welcome to the DQe-c wiki!
+
+DQe-c (or Data Quality Explorer's completeness tool) is a tool for testing completeness [and a bit of conformance] in clinical data repositories. 
