@@ -1,1 +1,1 @@
-(c) Hossein Estiri 2017
+© 2017 Hossein Estiri
